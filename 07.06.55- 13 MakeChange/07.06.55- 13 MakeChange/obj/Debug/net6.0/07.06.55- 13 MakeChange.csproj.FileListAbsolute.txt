@@ -1,0 +1,15 @@
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\bin\Debug\net6.0\07.06.55- 13 MakeChange.exe
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\bin\Debug\net6.0\07.06.55- 13 MakeChange.deps.json
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\bin\Debug\net6.0\07.06.55- 13 MakeChange.runtimeconfig.json
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\bin\Debug\net6.0\07.06.55- 13 MakeChange.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\bin\Debug\net6.0\07.06.55- 13 MakeChange.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\obj\Debug\net6.0\07.06.55- 13 MakeChange.csproj.AssemblyReference.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\obj\Debug\net6.0\07.06.55- 13 MakeChange.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\obj\Debug\net6.0\07.06.55- 13 MakeChange.AssemblyInfoInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\obj\Debug\net6.0\07.06.55- 13 MakeChange.AssemblyInfo.cs
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\obj\Debug\net6.0\07.06.55- 13 MakeChange.csproj.CoreCompileInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\obj\Debug\net6.0\07.06.55- 13 MakeChange.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\obj\Debug\net6.0\refint\07.06.55- 13 MakeChange.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\obj\Debug\net6.0\07.06.55- 13 MakeChange.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\obj\Debug\net6.0\07.06.55- 13 MakeChange.genruntimeconfig.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.06.55- 13 MakeChange\07.06.55- 13 MakeChange\obj\Debug\net6.0\ref\07.06.55- 13 MakeChange.dll
